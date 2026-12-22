@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://windycitypayroll.com/sitemap.xml
